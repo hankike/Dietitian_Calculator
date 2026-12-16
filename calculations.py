@@ -34,3 +34,8 @@ def ideal_body_weight(gender, height):
     # SOrry, no woke here
     else:
         return "Invalid gender. Please enter male or female."
+
+
+def adjusted_body_weight(current_weight, ideal_weight):
+    # Finding the adjusted body weight with our known variables
+    return ideal_weight + ((current_weight - ideal_weight) / 4)
