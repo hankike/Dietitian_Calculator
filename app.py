@@ -26,6 +26,7 @@ height = st.selectbox(
 current_weight = st.number_input(
     "Current Body Weight (lbs)",
     min_value=0.0,
+    value=None,
     step=1.0,
     placeholder="Enter weight"
 )
