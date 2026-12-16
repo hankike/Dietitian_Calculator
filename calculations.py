@@ -1,6 +1,23 @@
 import pandas as pd
 
 
+def convert_height(height):
+    # Removing the ' or " parts
+    try:
+        feet, inches = height.split("'")
+        feet = int(feet)
+        inches = int(inches.replace('"', '').strip())
+
+        # In case error in input
+        if feet < 0 or inches < 0 or inches >= 12:
+            return None
+
+        return (feet * 12) + inches
+
+    except (ValueError, AttributeError):
+        return None
+
+
 def ideal_body_weight(gender, height):
     # In case height is under 5 feet
     if height < 60:
