@@ -17,7 +17,7 @@ gender = st.selectbox(
     ["Female", "Male"]
 )
 
-height = st.text_input(
+height = st.selectbox(
     "Height",
     options=range(60, 79),
     format_func=lambda x: f"{x // 12}'{x % 12}\""
@@ -33,8 +33,8 @@ current_weight = st.number_input(
 # Calculate button
 if st.button("Calculate", type="primary"):
 
-    # Convert height into inches
-    height_inches = calc.convert_height(height)
+    # Get our inches
+    height_inches = height
 
     if height_inches is None:
         st.error("You forgot the height bruh.")
