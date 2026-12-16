@@ -19,15 +19,15 @@ gender = st.selectbox(
 
 height = st.selectbox(
     "Height",
-    options=range(60, 79),
+    options=range(60, 80),
     format_func=lambda x: f"{x // 12}'{x % 12}\""
 )
 
 current_weight = st.number_input(
     "Current Body Weight (lbs)",
     min_value=0.0,
-    value=150.0,
-    step=1.0
+    step=1.0,
+    placeholder="Enter weight"
 )
 
 # Calculate button
