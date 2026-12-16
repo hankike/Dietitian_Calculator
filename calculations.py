@@ -4,8 +4,15 @@ import pandas as pd
 def convert_height(height):
     # Removing the ' or " parts
     try:
+        height = height.strip()
+
+        # Handle multiple characters
+        height = height.replace("’", "'")
+        height = height.replace("′", "'")
+
         feet, inches = height.split("'")
-        feet = int(feet)
+
+        feet = int(feet.strip())
         inches = int(inches.replace('"', '').strip())
 
         # In case error in input
