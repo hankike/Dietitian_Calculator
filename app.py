@@ -69,5 +69,5 @@ if st.button("Calculate", type="primary"):
 
             col2.metric(
                 "Adjusted Body Weight (in kgs)",
-                f"{abw:.2f} kgs"
+                f"{abw_kg:.2f} kgs"
             )
