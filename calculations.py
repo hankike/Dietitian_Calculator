@@ -1,0 +1,19 @@
+import pandas as pd
+
+
+def ideal_body_weight(gender, height):
+    # In case height is under 5 feet
+    if height < 60:
+        return "Sorry, you have to do this manually. Womp womp."
+
+    # Calculating female IDW
+    if gender.lower() == "female":
+        return 100 + (5 * (height - 60))
+
+    # Calculating male IDW
+    elif gender.lower() == "male":
+        return 106 + (6 * (height - 60))
+
+    # SOrry, no woke here
+    else:
+        return "Invalid gender. Please enter male or female."
