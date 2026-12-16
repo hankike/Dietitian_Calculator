@@ -19,7 +19,8 @@ gender = st.selectbox(
 
 height = st.text_input(
     "Height",
-    placeholder="Example: 5'5"
+    options=range(60, 79),
+    format_func=lambda x: f"{x // 12}'{x % 12}\""
 )
 
 current_weight = st.number_input(
