@@ -52,6 +52,8 @@ if st.button("Calculate", type="primary"):
                 ibw
             )
 
+            abw_kg = abw / 2.2
+
             # Display results
             st.divider()
             st.subheader("Results")
@@ -64,6 +66,6 @@ if st.button("Calculate", type="primary"):
             )
 
             col2.metric(
-                "Adjusted Body Weight",
-                f"{abw:.2f} lbs"
+                "Adjusted Body Weight (in kgs)",
+                f"{abw:.2f} kgs"
             )
